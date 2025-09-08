@@ -102,4 +102,4 @@ Relatórios Gerenciais
 
 ---
 
-**⭐ Se este projeto foi útil, deixe uma estrela no repositório!**
+**Desenvolvido como parte da Formação Power BI Analyst - Digital Innovation One**
